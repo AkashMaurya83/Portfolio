@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body{
+    width: 100%;
+    height: 100%;
+   /* display: flex; */
+}
+:root {
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --box-bg: #dbeafe;
+    --box-text: #1e40af;
+    --border: #e2e8f0;
+    --shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+.main{
+    width: 100%;
+    height: 100%;
+}
+.nevg{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.nav-link{
+    display: flex;
+    gap:28px
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo span{
+    color: var(--primary);
+}
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    line-height: 1.6;
+}
+.bage{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+  /*  background-color: #1d4ed8;*/
+    width: 100%;
+    height: 5%;
+    
+}
+
+.box{ 
+    margin-top: 7px;
+    align-content: center;
+    background-color: #dbeafe;
+       width: 350px;
+    height: 30px;
+    border-radius: 20px;
+    
+}
+.name{
+    text-align: center;
+    
+    justify-content: center;
+    font-weight: bold;
+    font-size: 40px;
+    font-family: "Consolas";
+    margin-top:10px;
+}
+.name span{
+    color: #2563eb;
+    margin-top: 0px;
+    font-family: "Consolas";
+    font-weight: bold;
+    
+}
+.parag{
+    width: 100%;
+
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Arial Rounded MT Bold";
+}
+.btnProject{
+    transform: translate(-70px,30px);
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+.btnProject button{
+    width: 200px;
+    height: 60px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: var(--primary);
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.btnProject button:hover{
+    background-color: #1d4ed8;
+}
